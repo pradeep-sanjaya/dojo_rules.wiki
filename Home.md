@@ -1,1 +1,3 @@
-Welcome to the dojo_rules wiki!
+All members should read the rules
+
+[Deadly Vipers](https://github.com/deadlyvipers)
